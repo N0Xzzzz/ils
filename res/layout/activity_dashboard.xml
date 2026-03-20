@@ -1,0 +1,61 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/bg_dashboard"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Logo -->
+    <ImageView
+        android:src="@drawable/logo_sti"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Digital Clock -->
+    <TextView
+        android:id="@+id/clockText"
+        android:textSize="20sp"
+        android:textColor="@color/colorAccent"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp"/>
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/safeBrowsingBtn"
+        android:text="Safe Browsing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/passwordBtn"
+        android:text="Password Management"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/phishingBtn"
+        android:text="Phishing Detection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/quizBtn"
+        android:text="Cyber Quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@android:color/black"/>
+</LinearLayout>
